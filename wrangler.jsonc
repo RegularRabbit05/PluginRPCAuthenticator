@@ -11,6 +11,8 @@
 	"placement": { "mode": "smart" },
 	"vars": {
 		"DISCORD_CLIENT_ID": "YOUR_CLIENT_ID",
-		"DISCORD_CLIENT_SECRET": "YOUR_CLIENT_SECRET"
+		"DISCORD_CLIENT_SECRET": "YOUR_CLIENT_SECRET",
+		"BACKEND_ENDPOINT": "https://yourendpoint",
+		"BACKEND_KEY": "YOUR_MANAGEMENT_KEY"
 	}
 }
